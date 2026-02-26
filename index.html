@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIDE and SHOW in JQUERY</title>
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+<style> body {
+    background: wheat;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background: rgba(159, 162, 166, 0.8);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 2.5em;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    font-weight: 700;
+    color: burlywood;
+}
+
+header img {
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+</style>
+
+</head>
+
+    
+    <header class="bg-info text-white py-5 mb-5">
+        <div class="container text-center">
+            <img src="PIC.jpg" alt="collector" class="mb-3" style="width: 100px;">
+            <h1><strong>RONALD REAGAN D. MARZON</strong></h1>
+            <h2>HIDE and SHOW in JQUERY</h2>
+        </div>
+    </header>
+<body>
+<div id="main-container">
+             
+        
+        <img id="profilePic" class="profile-picture" src="PIC.jpg" alt="Profile Picture">
+        
+        
+        <div class="info-section">
+            <div class="info-item">
+                <span class="info-label">ID Number:</span>
+                <span class="info-value">2023001</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">First Name:</span>
+                <span class="info-value">RONALD REAGAN</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">Last Name:</span>
+                <span class="info-value">MARZON</span>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">Course:</span>
+                <span class="info-value">Master of Science in Information Technology</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Year:</span>
+                <span class="info-value">1st Year</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            
+            $('#profilePic').hover(
+                function() {
+                  
+                    $(this).css('filter', 'brightness(80) saturate(300) ');
+                },
+                function() {
+                    
+                    $(this).css('filter', 'brightness(1) saturate(1)');
+                }
+            );
+        });
+    </script>
+
+    </body>
+</html>
